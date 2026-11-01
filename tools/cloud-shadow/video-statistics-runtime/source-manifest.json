@@ -1,0 +1,116 @@
+[
+  {
+    "source": "hotvideo/pipeline/cover.mjs",
+    "path": "video-statistics-runtime/hotvideo/pipeline/cover.mjs",
+    "sha256": "4529713b8abfea009aea767aad94a4798b957ed90b6238f1e7717b6de010e4ca",
+    "bytes": 2347
+  },
+  {
+    "source": "hotvideo/pipeline/feishu-identity.mjs",
+    "path": "video-statistics-runtime/hotvideo/pipeline/feishu-identity.mjs",
+    "sha256": "dc1e92b37fe01168ed9bb940e54601d0620e71703b78cdb87f41d09b8a9a4acd",
+    "bytes": 388
+  },
+  {
+    "source": "hotvideo/pipeline/interaction-snapshots.mjs",
+    "path": "video-statistics-runtime/hotvideo/pipeline/interaction-snapshots.mjs",
+    "sha256": "bde72bc0824296d8e915a739f943566d8599653b6b60fe10f37700bbddd80fad",
+    "bytes": 2412
+  },
+  {
+    "source": "hotvideo/pipeline/json-file.mjs",
+    "path": "video-statistics-runtime/hotvideo/pipeline/json-file.mjs",
+    "sha256": "c91e8b96e0c3720e38e26c494cdc2c5506c30ea5a7b72fb7098447614570d10c",
+    "bytes": 830
+  },
+  {
+    "source": "hotvideo/pipeline/publish.mjs",
+    "path": "video-statistics-runtime/hotvideo/pipeline/publish.mjs",
+    "sha256": "c0f3514d9fa0602898d230bbf6b6820b191eec9bc2dd60143dbdc106137f15d8",
+    "bytes": 42215
+  },
+  {
+    "source": "hotvideo/pipeline/refresh-policy.mjs",
+    "path": "video-statistics-runtime/hotvideo/pipeline/refresh-policy.mjs",
+    "sha256": "43492268325dc77d1843cd0d74417be9b2e2b18b8c2eff48b99b7802d2e67a84",
+    "bytes": 4655
+  },
+  {
+    "source": "hotvideo/pipeline/video-infra-command.mjs",
+    "path": "video-statistics-runtime/hotvideo/pipeline/video-infra-command.mjs",
+    "sha256": "c6f9f853c4408681b9673bb75ed95f7e3da72e90f86c64affda9fbf05b51851f",
+    "bytes": 282
+  },
+  {
+    "source": "hotvideo/pipeline/video-url.mjs",
+    "path": "video-statistics-runtime/hotvideo/pipeline/video-url.mjs",
+    "sha256": "1014fc327212d4c2378d1c4a265aebcf57d89afd2cabfc6ff1bf4f21934ce968",
+    "bytes": 843
+  },
+  {
+    "source": "hotvideo/pipeline/workbench-output.mjs",
+    "path": "video-statistics-runtime/hotvideo/pipeline/workbench-output.mjs",
+    "sha256": "c05be08f0578505c807897cc8529025e5a8ef08415d50797a999c12724a9a32c",
+    "bytes": 1404
+  },
+  {
+    "source": "hotvideo/sources/bilibili-ai/config.mjs",
+    "path": "video-statistics-runtime/hotvideo/sources/bilibili-ai/config.mjs",
+    "sha256": "bbea25853b9779b8efc2e55e95e56c670db23d7aebc888d85dc93888eadd68e5",
+    "bytes": 1676
+  },
+  {
+    "source": "hotvideo/sources/bilibili-ai/refresh-interactions.mjs",
+    "path": "video-statistics-runtime/hotvideo/sources/bilibili-ai/refresh-interactions.mjs",
+    "sha256": "ed868f9fe06b3c546fb856d79f9eb98d35588ca212dfd265660ffa143624b639",
+    "bytes": 9622
+  },
+  {
+    "source": "hotvideo/sources/youtube-ai/config.mjs",
+    "path": "video-statistics-runtime/hotvideo/sources/youtube-ai/config.mjs",
+    "sha256": "908ddf4968d31fe09b757875ca5b9983d8e254449c6212357762840f4a99c8bc",
+    "bytes": 3910
+  },
+  {
+    "source": "hotvideo/sources/youtube-ai/refresh-interactions.mjs",
+    "path": "video-statistics-runtime/hotvideo/sources/youtube-ai/refresh-interactions.mjs",
+    "sha256": "5366c1b10957b760155704d86995e7119d43f613cfbb726925ce2f58b7fd3126",
+    "bytes": 10872
+  },
+  {
+    "source": "hotvideo/sources/youtube-ai/youtube-api.mjs",
+    "path": "video-statistics-runtime/hotvideo/sources/youtube-ai/youtube-api.mjs",
+    "sha256": "e9d40f024994046aea4a0d0a23d4a0afbe407672177a478cd82d49362a3d4816",
+    "bytes": 5932
+  },
+  {
+    "source": "tools/content-workbench/src/server/config.mjs",
+    "path": "video-statistics-runtime/tools/content-workbench/src/server/config.mjs",
+    "sha256": "e56a04b6961fc06d6463440a817048ec7a923e4ef4147d6d20b83a27d05b6187",
+    "bytes": 6851
+  },
+  {
+    "source": "tools/content-workbench/src/server/errors.mjs",
+    "path": "video-statistics-runtime/tools/content-workbench/src/server/errors.mjs",
+    "sha256": "a4be36e195b31795bdfabb7efc04c5d997ef4a9ca78ca88c5527a77be1834bae",
+    "bytes": 1031
+  },
+  {
+    "source": "tools/content-workbench/src/server/live/contract.mjs",
+    "path": "video-statistics-runtime/tools/content-workbench/src/server/live/contract.mjs",
+    "sha256": "ee720898ca5fd00215806ec76ace36e63151932715e23275f5017f33cd596856",
+    "bytes": 1322
+  },
+  {
+    "source": "tools/content-workbench/src/server/live/notifier.mjs",
+    "path": "video-statistics-runtime/tools/content-workbench/src/server/live/notifier.mjs",
+    "sha256": "6d461978ad1c1a5aa6fcb1c2432574fbad07e1cf60df7e1f48bd5265e1ead910",
+    "bytes": 2036
+  },
+  {
+    "source": "tools/content-workbench/src/server/util.mjs",
+    "path": "video-statistics-runtime/tools/content-workbench/src/server/util.mjs",
+    "sha256": "0e0ff338183785624d909658ef2c9d83a923dc8376ab538909af85306dc53af2",
+    "bytes": 1337
+  }
+]
