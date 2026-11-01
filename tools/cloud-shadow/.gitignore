@@ -1,0 +1,7 @@
+.env
+.env.*
+auth.json
+*.key
+data/
+logs/
+video-statistics-out/

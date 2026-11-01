@@ -1,14 +1,13 @@
 name: Video statistics cloud shadow
 on:
-  push:
-    branches: [codex/video-statistics-shadow-20261102]
-    paths:
-      - .github/workflows/video-statistics-cloud-shadow.yml
-      - tools/cloud-shadow/video-statistics*
-      - tools/cloud-shadow/video-statistics-runtime/**
+  schedule:
+    - cron: '0 0 * * *'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: youtube-statistics-readonly-shadow
+  cancel-in-progress: false
 jobs:
   shadow:
     runs-on: ubuntu-latest
@@ -22,22 +21,22 @@ jobs:
           node-version: '22'
       - name: Focused shadow safety tests
         run: node --test tools/cloud-shadow/video-statistics-shadow.test.mjs
-      - name: Fetch public statistics with production modules in dry-run
+      - name: YouTube only, real-clock limited window, dry-run
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           TZ: Asia/Shanghai
-        run: node tools/cloud-shadow/video-statistics-shadow.mjs tools/cloud-shadow/video-statistics-input.json out/video-statistics-shadow
+        run: node tools/cloud-shadow/video-statistics-scheduled.mjs tools/cloud-shadow/video-statistics-input.json tools/cloud-shadow/video-statistics-out/live
       - name: Replay frozen responses through the same field mapping
         if: always()
         env:
           TZ: Asia/Shanghai
-        run: node tools/cloud-shadow/video-statistics-shadow.mjs tools/cloud-shadow/video-statistics-input.json out/video-statistics-replay out/video-statistics-shadow/source-responses.json
+        run: node tools/cloud-shadow/video-statistics-scheduled.mjs tools/cloud-shadow/video-statistics-input.json tools/cloud-shadow/video-statistics-out/replay tools/cloud-shadow/video-statistics-out/live/source-responses.json
       - name: Upload evidence even on partial or HTTP failure
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: video-statistics-shadow-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            out/video-statistics-shadow/
-            out/video-statistics-replay/
+            tools/cloud-shadow/video-statistics-out/live/
+            tools/cloud-shadow/video-statistics-out/replay/
           if-no-files-found: error

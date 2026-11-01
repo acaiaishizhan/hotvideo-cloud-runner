@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "selectedSources": ["youtube-ai"],
+  "start": "2026-11-01T18:20:00Z",
+  "end": "2026-11-02T18:20:00Z",
+  "scheduleUtc": "0 0 * * *",
+  "scheduleBasis": "Current local refresh runs at 08:00 Asia/Shanghai / 09:00 Asia/Tokyo, equal to 00:00 UTC. The task name is not its trigger time."
+}
