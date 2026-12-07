@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import https from 'node:https';
 import path from 'node:path';
 
-const DEFAULT_FILES_BASE_URL = 'https://ark.cn-beijing.volces.com/api/v3';
+const DEFAULT_FILES_BASE_URL = 'https://ark.cn-beijing.volces.com/api/plan/v3';
 const DEFAULT_UPLOAD_TIMEOUT_MS = 1800000;
 const DEFAULT_POLL_INTERVAL_MS = 1500;
 const DEFAULT_ACTIVE_TIMEOUT_MS = 120000;

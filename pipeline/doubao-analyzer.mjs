@@ -19,8 +19,8 @@ import {
 } from './doubao-files.mjs';
 
 const WORKSPACE_ROOT = path.resolve(import.meta.dirname, '..', '..');
-const DEFAULT_BASE_URL = 'https://ark.cn-beijing.volces.com/api/coding/v3';
-const DEFAULT_MODEL = 'doubao-seed-2.1-turbo';
+const DEFAULT_BASE_URL = 'https://ark.cn-beijing.volces.com/api/plan/v3';
+const DEFAULT_MODEL = 'doubao-seed-2.1-lite';
 const DEFAULT_FAST_TIMEOUT_MS = 360000;
 const DEFAULT_SLOW_TIMEOUT_MS = 900000;
 const DEFAULT_MAX_VIDEO_BYTES = 32 * 1024 * 1024;

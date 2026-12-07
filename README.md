@@ -23,3 +23,5 @@ download and analysis. Missing duration alone is not sufficient evidence.
 Analysis concurrency is 2; transient chat request errors get at most 2 retries with
 30/60 second delays. Invalid inputs and authentication errors are not retried.
 The analyzer default follows the current source runtime: `doubao-seed-2.1-turbo`.
+
+The Ark model defaults use the Agent Plan OpenAI endpoint. The disabled cloud ingest workflows also use Ark Files for uploaded video. Verify the plan’s Files endpoint and video input with the new key before enabling those workflows.

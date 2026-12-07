@@ -17,8 +17,8 @@ import {
 } from './transcribe-video-copy.mjs';
 
 const WORKSPACE_ROOT = path.resolve(import.meta.dirname, '..', '..');
-const DEFAULT_BASE_URL = 'https://ark.cn-beijing.volces.com/api/coding/v3';
-const DEFAULT_MODEL = 'doubao-seed-2.0-pro';
+const DEFAULT_BASE_URL = 'https://ark.cn-beijing.volces.com/api/plan/v3';
+const DEFAULT_MODEL = 'doubao-seed-2.1-pro';
 const DEFAULT_TIMEOUT_MS = 180000;
 const DEFAULT_MAX_VIDEO_BYTES = 32 * 1024 * 1024;
 

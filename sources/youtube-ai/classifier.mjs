@@ -2,8 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const WORKSPACE_ROOT = path.resolve(import.meta.dirname, '..', '..', '..');
-const DEFAULT_BASE_URL = 'https://ark.cn-beijing.volces.com/api/coding/v3';
-const DEFAULT_MODEL = 'doubao-seed-2.1-turbo';
+const DEFAULT_BASE_URL = 'https://ark.cn-beijing.volces.com/api/plan/v3';
+const DEFAULT_MODEL = 'doubao-seed-2.1-lite';
 
 function readEnvValue(name) {
   if (process.env[name]) return process.env[name];

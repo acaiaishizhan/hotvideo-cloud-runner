@@ -172,7 +172,8 @@ test('resolveDoubaoAnalyzerOptions uses bounded fast-lane requests without inlin
     HOTVIDEO_DOUBAO_API_KEY: 'test-key',
   });
 
-  assert.equal(options.model, 'doubao-seed-2.1-turbo');
+  assert.equal(options.model, 'doubao-seed-2.1-lite');
+  assert.equal(options.baseUrl, 'https://ark.cn-beijing.volces.com/api/plan/v3');
   assert.equal(options.timeoutMs, 360000);
   assert.equal(options.retries, 0);
   assert.equal(options.transport, 'https');
